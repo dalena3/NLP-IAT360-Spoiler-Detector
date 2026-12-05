@@ -50,10 +50,12 @@ Before fine-tuning, both RoBERTa models predicted a single class for every revie
 
 Tuning was done on **Stage 2**, starting from the saved Stage 2 baseline and trained on our collected fine-tuning data (214 train / 54 validation).
 
-| Hyperparameter | Values tested | Result |
-|----------------|---------------|--------|
-| Weight decay | 0.0, 0.01, 0.05, 0.1, 0.5, 1.0 | All configurations gave the same metrics (Macro F1 0.7375). The baseline value of 0.0 had the lowest validation loss, so it was kept. |
-| Learning rate scheduler | linear, cosine, polynomial, constant (with and without 4 warmup steps) | _Add results here after running the experiment._ |
+| Hyperparameter | Tested by | Values tested | Result |
+|----------------|-----------|---------------|--------|
+| Weight decay | Michelle | 0.0, 0.01, 0.05, 0.1, 0.5, 1.0 | All configurations gave the same metrics (Macro F1 0.7375). The baseline value of 0.0 had the lowest validation loss, so it was kept. |
+| Batch size | Yumin | 4, 8, 16, 32 | Batch size 8 achieved the highest Macro F1 (0.7957). Smaller batch sizes worked better on this dataset, likely because the fine-tuning set is small (214 training samples) and smaller batches give more weight updates per epoch. |
+| Learning rate | Nicole | 1e-5, 2e-5, 5e-5 | Learning rate 5e-5 achieved the highest Macro F1 (0.7198). The differences across values were small compared to the batch size experiments. |
+| LR scheduler | Dalena | linear, cosine, polynomial, constant (with and without 4 warmup steps) | The constant_with_warmup scheduler with 4 warmup steps achieved the highest Macro F1 (0.7750). Adding warmup steps improved results for every scheduler type. |
 
 Results are saved as CSV files in the shared Drive folder (`weight_decay_tuning_results.csv`, `lr_scheduler_tuning_results.csv`).
 
