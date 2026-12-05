@@ -46,6 +46,15 @@ A review goes through Stage 1 first. If it is a spoiler, Stage 2 predicts whethe
 
 Before fine-tuning, both RoBERTa models predicted a single class for every review (Macro F1 of 0.424 for Stage 1 and 0.392 for Stage 2).
 
+## Results (collected test set)
+
+The best Stage 2 model was retrained with batch_size=8 (the best hyperparameter from tuning) and evaluated on our collected reviews.
+
+| Model | Test accuracy | Test Macro F1 |
+|-------|---------------|---------------|
+| Stage 1 baseline on collected test (298 reviews) | 0.56 | 0.56 |
+| Stage 2 best model on collected test (198 reviews) | 0.63 | 0.63 |
+
 ## Hyperparameter Tuning
 
 Tuning was done on **Stage 2**, starting from the saved Stage 2 baseline and trained on our collected fine-tuning data (214 train / 54 validation).
@@ -82,7 +91,7 @@ pip install numpy torch datasets transformers evaluate kagglehub scikit-learn pa
 
 ```
 .
-├── spoiler_detector.ipynb   # Full pipeline: data prep, Stage 1, Stage 2, tuning
+├── spoiler_detector2.ipynb # Full pipeline: data prep, Stage 1, Stage 2, tuning, evaluation
 └── README.md
 ```
 
