@@ -136,7 +136,7 @@ IAT360, Group 7
 - **Nicole:** Stage 2 learning rate tuning.
 - **Dalena:** Stage 2 learning rate scheduler tuning.
 
-Timeline
+Timeline : 
 Nov 20-23
 Submit idea post, comment on another group’s idea
 Download and explore datasets
