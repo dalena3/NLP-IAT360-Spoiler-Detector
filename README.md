@@ -123,10 +123,30 @@ pip install numpy torch datasets transformers accelerate evaluate kagglehub scik
 IAT360, Group 7
 
 - **All members:** collected and labelled about 150 reviews each for our own dataset.
+
+- Hyperparameters: 
 - **Michelle:** Stage 2 weight decay tuning.
 - **Yumin:** Stage 2 batch size tuning.
 - **Nicole:** Stage 2 learning rate tuning.
 - **Dalena:** Stage 2 learning rate scheduler tuning.
+
+Timeline
+- Nov 20-23
+Submit idea post, comment on another group’s idea
+Download and explore datasets
+
+Nov 23-28 Dalena and michelle 
+Preprocess dataset, set up training environment and baseline model
+Each member collects and labelled about 150 reviews each for our own dataset.
+
+Nov 28-Dec 2 Yumin and Nicole 
+Hyperparameter tuning (1 each)
+Record and submit 5-min presentation video (all members present)
+
+Dec 2-9
+Finalize evaluation, write report, prepare final submission
+Report writing and formatting
+Final model evaluation and GitHub organization
 
 ## Acknowledgements
 
