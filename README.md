@@ -2,6 +2,7 @@
 
 
 ## Google drive with data ,datasets, results :  https://drive.google.com/drive/folders/11KCCyXVztHlryuD0Pj6SWVDKPhNMxSTI?usp=sharing 
+Note: dataset was too large to upload to GitHub. It can be found in the drive. However, we added our collected dataset to the GitHub and it can also be found in the drive
 
 ## Report link : https://docs.google.com/document/d/1rXhwF4fvrLDUIfkOI02FZYz9Av07y8iQuIZccC2A6Cw/edit?usp=sharing
 
