@@ -3,7 +3,7 @@
 
 ## Google drive with data ,datasets, results :  https://drive.google.com/drive/folders/11KCCyXVztHlryuD0Pj6SWVDKPhNMxSTI?usp=sharing 
 
-## Report link : 
+## Report link : https://docs.google.com/document/d/1rXhwF4fvrLDUIfkOI02FZYz9Av07y8iQuIZccC2A6Cw/edit?usp=sharing
 
 **IAT360 NLP Final Project, Group 7**
 
