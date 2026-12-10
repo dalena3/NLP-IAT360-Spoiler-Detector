@@ -136,15 +136,15 @@ IAT360, Group 7
 - **Dalena:** Stage 2 learning rate scheduler tuning.
 
 Timeline
-- Nov 20-23
+Nov 20-23
 Submit idea post, comment on another group’s idea
 Download and explore datasets
 
-Nov 23-28 Dalena and michelle 
+Nov 23-28 Dalena and Michelle 
 Preprocess dataset, set up training environment and baseline model
 Each member collects and labelled about 150 reviews each for our own dataset.
 
-Nov 28-Dec 2 Yumin and Nicole 
+Nov 28- Dec 2 Yumin and Nicole 
 Hyperparameter tuning (1 each)
 Record and submit 5-min presentation video (all members present)
 
