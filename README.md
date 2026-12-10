@@ -1,7 +1,7 @@
 # Spoiler Detector: Two-Stage Movie Review Classifier
 
 
-# Google drive with data https://drive.google.com/drive/folders/11KCCyXVztHlryuD0Pj6SWVDKPhNMxSTI?usp=sharing
+## Google drive with data ,datasets, results :  https://drive.google.com/drive/folders/11KCCyXVztHlryuD0Pj6SWVDKPhNMxSTI?usp=sharing 
 
 **IAT360 NLP Final Project, Group 7**
 
