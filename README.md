@@ -1,5 +1,8 @@
 # Spoiler Detector: Two-Stage Movie Review Classifier
 
+
+# Google drive with data https://drive.google.com/drive/folders/11KCCyXVztHlryuD0Pj6SWVDKPhNMxSTI?usp=sharing
+
 **IAT360 NLP Final Project, Group 7**
 
 A two-stage NLP system that fine-tunes RoBERTa (`roberta-base`) to detect spoilers in movie reviews and rate how serious they are.
