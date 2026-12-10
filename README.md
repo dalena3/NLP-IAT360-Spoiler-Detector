@@ -25,7 +25,7 @@ A review goes through Stage 1 first. If it is a spoiler, Stage 2 predicts whethe
 
 - **Hugging Face:** [`leoole/spoiler-detector`](https://huggingface.co/datasets/leoole/spoiler-detector) (4,773 reviews with `has_spoiler` and `severity`). No licence is stated on the dataset page.
 - **Kaggle:** [`rmisra/imdb-spoiler-dataset`](https://www.kaggle.com/datasets/rmisra/imdb-spoiler-dataset) (about 574k IMDb reviews with `is_spoiler`, CC BY 4.0).
-- **Our own collected reviews:** about 600 reviews (about 150 per member) gathered from sites such as Letterboxd, Reddit and IMDb, and labelled by us as Safe, Mild or Major.
+- **Our own collected reviews:** about 600 reviews (about 150 per member) gathered from sites such as Letterboxd, Reddit, MoveSpoiler and IMDb, and labelled by us as Safe, Mild or Major.
   - Fine-tuning set: 268 Mild/Major reviews (214 train / 54 validation)
   - Test set: 298 reviews (100 Safe, 98 Mild, 100 Major)
 
